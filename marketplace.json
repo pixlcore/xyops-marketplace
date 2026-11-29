@@ -138,6 +138,7 @@
 			"author": "PixlCore",
 			"description": "Fetch current conditions and forecasts from the free Open-Meteo API.",
 			"versions": [
+				"v1.0.6",
 				"v1.0.5",
 				"v1.0.4",
 				"v1.0.2",
@@ -157,7 +158,7 @@
 				"METEO_API_KEY": ""
 			},
 			"created": "2026-01-11",
-			"modified": "2026-11-23"
+			"modified": "2026-11-28"
 		},
 		{
 			"id": "pixlcore/xyplug-replicate",
