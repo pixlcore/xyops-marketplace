@@ -657,6 +657,7 @@
 			"author": "Nick Dollimount",
 			"description": "Execute PowerShell script code using xyOps events.",
 			"versions": [
+				"v1.6.6",
 				"v1.6.5",
 				"v1.6.4",
 				"v1.6.3",
@@ -685,7 +686,7 @@
 				"powershell"
 			],
 			"created": "2026-01-18",
-			"modified": "2026-11-29"
+			"modified": "2026-12-02"
 		},
 		{
 			"id": "nickdollimount/xyplug-join-notification",
