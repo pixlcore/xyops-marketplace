@@ -571,6 +571,7 @@
 			"author": "PixlCore",
 			"description": "Add 2,000+ icons from the selfh.st Icon Pack into xyOps.",
 			"versions": [
+				"v1.0.3",
 				"v1.0.2",
 				"v1.0.1"
 			],
@@ -582,7 +583,7 @@
 			],
 			"requires": [],
 			"created": "2026-09-30",
-			"modified": "2026-10-29"
+			"modified": "2026-12-03"
 		},
 		{
 			"id": "pixlcore/xyext-mcp",
