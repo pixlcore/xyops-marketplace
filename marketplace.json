@@ -433,6 +433,7 @@
 			"author": "PixlCore",
 			"description": "Upload, download, list, and delete files on SFTP servers.",
 			"versions": [
+				"v1.0.3",
 				"v1.0.2",
 				"v1.0.1",
 				"v1.0.0"
@@ -448,7 +449,7 @@
 				"npx"
 			],
 			"created": "2026-05-28",
-			"modified": "2026-06-10"
+			"modified": "2026-12-28"
 		},
 		{
 			"id": "pixlcore/xyplug-sheets",
