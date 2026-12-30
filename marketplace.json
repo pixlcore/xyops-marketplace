@@ -1436,6 +1436,33 @@
 			},
 			"created": "2026-10-29",
 			"modified": "2026-10-29"
+		},
+		{
+			"id": "automatio-co/xyplug-automatio",
+			"title": "Automatio",
+			"author": "Automatio",
+			"description": "Hand a task in plain words to an AI agent that works in a real browser, or search the web, read a page and take a screenshot. The answer goes to the next job.",
+			"versions": [
+				"v1.0.1"
+			],
+			"type": "plugin",
+			"plugin_type": "event",
+			"license": "MIT",
+			"tags": [
+				"AI",
+				"Agent",
+				"Browser",
+				"Web Search"
+			],
+			"requires": [
+				"npx",
+				"git"
+			],
+			"env": {
+				"AUTOMATIO_API_KEY": ""
+			},
+			"created": "2026-12-30",
+			"modified": "2026-12-30"
 		}
 	]
 }
